@@ -167,3 +167,73 @@ body[data-theme=ruby] .button.primary:focus-visible{box-shadow:0 0 0 3px #f2a8b8
 body[data-theme=gold] .button.primary:focus-visible{box-shadow:0 0 0 3px #d7c47b70}
 
 
+
+/* Category pies, view toggle, and hover details for monthly spending. */
+.today-pie-wrap{position:relative;z-index:1;display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:18px;margin-top:28px}
+.pie-chart{width:132px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#ffffff35 0deg 360deg);box-shadow:0 0 0 5px #ffffff12}
+.pie-legend{display:grid;gap:8px;min-width:0}
+.pie-legend-item{display:grid;grid-template-columns:9px minmax(0,1fr) auto;align-items:center;gap:7px;min-width:0;font-size:10px}
+.pie-swatch{width:8px;height:8px;border-radius:50%}
+.pie-legend-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pie-legend-item strong{font:600 10px var(--display);white-space:nowrap}
+.pie-empty-note{font-size:10px;line-height:1.5;color:#f1cbd4}
+.daily-total-mark{display:none}
+.category-card-heading{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:16px}
+.category-card-heading .eyebrow{margin-bottom:7px}
+.chart-view-toggle{display:flex;gap:3px;padding:3px;border:1px solid #e7eae4;border-radius:8px;background:#f7f8f5}
+.chart-view-toggle button{border:0;border-radius:6px;background:transparent;padding:6px 9px;color:#7b857c;font:600 9px var(--sans);cursor:pointer;transition:background .18s,color .18s,box-shadow .18s}
+.chart-view-toggle button[aria-pressed=true]{background:#fff;color:#315b43;box-shadow:0 1px 4px #162d1b18}
+.category-pie-view{display:grid;grid-template-columns:minmax(100px,142px) minmax(0,1fr);align-items:center;gap:15px}
+.category-pie{width:100%;max-width:142px}
+.chart-column{cursor:pointer;border-radius:5px 5px 0 0;transition:background .15s,transform .15s}
+.chart-column:hover,.chart-column.selected{background:#8419220c;transform:translateY(-1px)}
+.chart-column:focus-visible{outline:2px solid #c85b6c;outline-offset:2px}
+.chart-column.selected .chart-bar.has-spend{filter:brightness(1.08);box-shadow:0 0 0 2px #c85b6c55}
+.daily-chart-detail{margin-top:14px;padding-top:12px;border-top:1px solid #eef0eb}
+.daily-chart-detail>.eyebrow{margin-bottom:8px}
+.daily-breakdown-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:10px;color:#303b33}
+.daily-breakdown-head strong{font:650 11px var(--display)}
+.daily-breakdown-head span{font-weight:650}
+.daily-breakdown-visual{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;gap:13px}
+.daily-breakdown-pie{width:100px}
+.daily-breakdown-visual .pie-legend{gap:6px}
+.daily-breakdown-visual .pie-legend-item{font-size:9px}
+.daily-breakdown-visual .pie-legend-item strong{font-size:9px}
+.daily-breakdown-empty{display:flex;justify-content:space-between;gap:8px;color:#818b82;font-size:10px}
+.daily-breakdown-empty strong{color:#344239}
+.chart-column:focus-visible{outline-color:#c85b6c}
+body[data-theme=ruby] .today-pie-wrap .pie-legend-item{color:#f7e3e8}
+body[data-theme=gold] .today-pie-wrap .pie-legend-item{color:#f0e6c9}
+body[data-theme=ruby] .chart-view-toggle{background:#f8e8eb;border-color:#e6bac2}
+body[data-theme=ruby] .chart-view-toggle button{color:#762631}
+body[data-theme=ruby] .chart-view-toggle button[aria-pressed=true]{background:#841922;color:#fff;box-shadow:0 1px 5px #54101935}
+body[data-theme=gold] .chart-view-toggle{background:#f3eedc;border-color:#ded0a3}
+body[data-theme=gold] .chart-view-toggle button{color:#625324}
+body[data-theme=gold] .chart-view-toggle button[aria-pressed=true]{background:#b3954e;color:#17140d;box-shadow:0 1px 5px #392b0f35}
+body[data-theme=ruby] .chart-column:hover,body[data-theme=ruby] .chart-column.selected{background:#84192210}
+body[data-theme=gold] .chart-column:hover,body[data-theme=gold] .chart-column.selected{background:#b3954e16}
+body[data-theme=ruby] .chart-column:focus-visible{outline-color:#e28b9b}
+body[data-theme=gold] .chart-column:focus-visible{outline-color:#d9bf78}
+body[data-theme=ruby] .chart-column.selected .chart-bar.has-spend{box-shadow:0 0 0 2px #d87888}
+body[data-theme=gold] .chart-column.selected .chart-bar.has-spend{box-shadow:0 0 0 2px #cfb366}
+body[data-theme=ruby] .daily-chart-detail{border-color:#f0d9de}
+body[data-theme=gold] .daily-chart-detail{border-color:#e9e0c8}
+body[data-theme=ruby] .daily-breakdown-head{color:#762631}
+body[data-theme=gold] .daily-breakdown-head{color:#625324}
+body[data-theme=ruby] .daily-breakdown-empty,body[data-theme=ruby] .daily-breakdown-empty strong{color:#762631}
+body[data-theme=gold] .daily-breakdown-empty,body[data-theme=gold] .daily-breakdown-empty strong{color:#625324}
+@media(max-width:740px){
+ .today-pie-wrap{grid-template-columns:115px minmax(0,1fr);gap:14px;margin-top:23px}
+ .today-pie-wrap>.pie-chart{width:115px}
+ .category-pie-view{grid-template-columns:115px minmax(0,1fr);gap:12px}
+ .daily-breakdown-visual{grid-template-columns:82px minmax(0,1fr);gap:10px}
+ .daily-breakdown-pie{width:82px}
+}
+@media(max-width:390px){
+ .today-pie-wrap{grid-template-columns:95px minmax(0,1fr);gap:10px}
+ .today-pie-wrap>.pie-chart{width:95px}
+ .category-pie-view{grid-template-columns:95px minmax(0,1fr);gap:10px}
+ .pie-legend-item{font-size:9px}
+}
+
+
