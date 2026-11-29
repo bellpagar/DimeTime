@@ -47,3 +47,8 @@ body .section-heading .text-button[data-go=monthly]{color:#fff}body .section-hea
 
 /* Match the expense page heading copy to its selected marble palette. */
 body[data-theme=ruby] .page-heading .eyebrow{color:#efb9c2}body[data-theme=ruby] .page-heading .lede{color:#f0cdd2}body[data-theme=gold] .page-heading .eyebrow{color:#d7c782}body[data-theme=gold] .page-heading .lede{color:#dfd1a5}
+
+/* Dashboard summary cards follow the selected theme and keep their totals readable. */
+body[data-theme=emerald] .stat-card{background:linear-gradient(145deg,#23684d,#174b39);border-color:#579276;color:#fff}body[data-theme=emerald] .stat-card .stat-label,body[data-theme=emerald] .stat-card small{color:#cce3d1}body[data-theme=emerald] .stat-card strong{color:#fff}body[data-theme=emerald] .stat-card .stat-icon{background:#ffffff1c;color:#d6efdc}
+body[data-theme=ruby] .stat-card{background:linear-gradient(145deg,#841922,#571119);border-color:#a14349;color:#fff}body[data-theme=ruby] .stat-card .stat-label,body[data-theme=ruby] .stat-card small{color:#f1cbd4}body[data-theme=ruby] .stat-card strong{color:#fff}body[data-theme=ruby] .stat-card .stat-icon{background:#ffffff20;color:#ffd8df}
+body[data-theme=gold] .stat-card{background:linear-gradient(145deg,#29251c,#17140f);border-color:#b89b55;color:#fff}body[data-theme=gold] .stat-card .stat-label,body[data-theme=gold] .stat-card small{color:#dfd1a5}body[data-theme=gold] .stat-card strong{color:#fff}body[data-theme=gold] .stat-card .stat-icon{background:#d7c47b20;color:#e7ce83}
