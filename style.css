@@ -52,3 +52,50 @@ body[data-theme=ruby] .page-heading .eyebrow{color:#efb9c2}body[data-theme=ruby]
 body[data-theme=emerald] .stat-card{background:linear-gradient(145deg,#23684d,#174b39);border-color:#579276;color:#fff}body[data-theme=emerald] .stat-card .stat-label,body[data-theme=emerald] .stat-card small{color:#cce3d1}body[data-theme=emerald] .stat-card strong{color:#fff}body[data-theme=emerald] .stat-card .stat-icon{background:#ffffff1c;color:#d6efdc}
 body[data-theme=ruby] .stat-card{background:linear-gradient(145deg,#841922,#571119);border-color:#a14349;color:#fff}body[data-theme=ruby] .stat-card .stat-label,body[data-theme=ruby] .stat-card small{color:#f1cbd4}body[data-theme=ruby] .stat-card strong{color:#fff}body[data-theme=ruby] .stat-card .stat-icon{background:#ffffff20;color:#ffd8df}
 body[data-theme=gold] .stat-card{background:linear-gradient(145deg,#29251c,#17140f);border-color:#b89b55;color:#fff}body[data-theme=gold] .stat-card .stat-label,body[data-theme=gold] .stat-card small{color:#dfd1a5}body[data-theme=gold] .stat-card strong{color:#fff}body[data-theme=gold] .stat-card .stat-icon{background:#d7c47b20;color:#e7ce83}
+
+
+/* Finish Ruby and Dark palette coverage for shared navigation, badges, and panels. */
+body[data-theme=ruby] .brand small,body[data-theme=ruby] .nav-link{color:#f0cbd1}
+body[data-theme=ruby] .nav-link b{color:#dc9da7}
+body[data-theme=ruby] .nav-link:hover{background:#ffffff12;color:#fff}
+body[data-theme=ruby] .nav-link.active{background:#f7e3e8;color:#841922}
+body[data-theme=ruby] .privacy-mark{border-color:#ffc0cb55;color:#f3b8c2}
+body[data-theme=ruby] .privacy-mark span{color:#f0d4d8}
+body[data-theme=ruby] .live-dot{background:#f29baa}
+body[data-theme=ruby] .list-heading p,body[data-theme=ruby] .section-heading .eyebrow{color:#f0cbd1}
+body[data-theme=ruby] .list-heading h2 span{background:#f7e3e8;color:#841922}
+body[data-theme=ruby] .schedule-datebar,body[data-theme=ruby] .time-reminder,body[data-theme=ruby] .productivity-card,body[data-theme=ruby] .insight-toolbar,body[data-theme=ruby] .reminder-note{background:#f8e8eb;border:1px solid #e6bac2}
+body[data-theme=ruby] .schedule-datebar .eyebrow,body[data-theme=ruby] .time-reminder,body[data-theme=ruby] .reminder-note{color:#762631}
+body[data-theme=ruby] .schedule-datebar strong,body[data-theme=ruby] .productivity-card strong,body[data-theme=ruby] .reminder-note strong{color:#68212b}
+body[data-theme=ruby] .day-switch button{border-color:#e6bac2;color:#841922}
+body[data-theme=ruby] .progress-ring{background:conic-gradient(#a93240 0deg,#f0cbd1 0deg)}
+body[data-theme=ruby] .progress-ring:after{background:#fff}
+body[data-theme=ruby] .progress-ring span,body[data-theme=ruby] .empty-state>span{color:#a93240}
+body[data-theme=ruby] .empty-state{color:#7f6c6f}
+body[data-theme=ruby] .empty-state strong{color:#68212b}
+body[data-theme=ruby] .empty-state p,body[data-theme=ruby] .productivity-card p,body[data-theme=ruby] .reminder-note p{color:#765c61}
+body[data-theme=ruby] .productivity-icon{background:#efd0d5;color:#841922}
+body[data-theme=ruby] .insight-toolbar input{border-color:#e6bac2;color:#68212b}
+body[data-theme=ruby] .insight-caption{color:#765c61}
+body[data-theme=gold] .brand small,body[data-theme=gold] .nav-link{color:#eadcae}
+body[data-theme=gold] .nav-link b{color:#d2bf7d}
+body[data-theme=gold] .nav-link:hover{background:#ffffff12;color:#fff}
+body[data-theme=gold] .nav-link.active{background:#f3eedc;color:#55451d}
+body[data-theme=gold] .privacy-mark{border-color:#d9bf7866;color:#e7ce83}
+body[data-theme=gold] .privacy-mark span{color:#e3d8b7}
+body[data-theme=gold] .live-dot{background:#e2c671}
+body[data-theme=gold] .list-heading p,body[data-theme=gold] .section-heading .eyebrow{color:#e4d8b4}
+body[data-theme=gold] .list-heading h2 span{background:#eee5c9;color:#645223}
+body[data-theme=gold] .schedule-datebar,body[data-theme=gold] .time-reminder,body[data-theme=gold] .productivity-card,body[data-theme=gold] .insight-toolbar,body[data-theme=gold] .reminder-note{background:#f3eedc;border:1px solid #ded0a3}
+body[data-theme=gold] .schedule-datebar .eyebrow,body[data-theme=gold] .time-reminder,body[data-theme=gold] .reminder-note{color:#625324}
+body[data-theme=gold] .schedule-datebar strong,body[data-theme=gold] .productivity-card strong,body[data-theme=gold] .reminder-note strong{color:#4c411f}
+body[data-theme=gold] .day-switch button{border-color:#ded0a3;color:#75602a}
+body[data-theme=gold] .progress-ring{background:conic-gradient(#aa8c3f 0deg,#e8dfc4 0deg)}
+body[data-theme=gold] .progress-ring:after{background:#fff}
+body[data-theme=gold] .progress-ring span,body[data-theme=gold] .empty-state>span{color:#9a7c33}
+body[data-theme=gold] .empty-state{color:#79735f}
+body[data-theme=gold] .empty-state strong{color:#514622}
+body[data-theme=gold] .empty-state p,body[data-theme=gold] .productivity-card p,body[data-theme=gold] .reminder-note p{color:#756b4f}
+body[data-theme=gold] .productivity-icon{background:#e9dfbd;color:#75602a}
+body[data-theme=gold] .insight-toolbar input{border-color:#ded0a3;color:#55451d}
+body[data-theme=gold] .insight-caption{color:#756b4f}
