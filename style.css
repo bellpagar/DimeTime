@@ -143,3 +143,27 @@ body[data-theme=gold] .insight-caption{color:#756b4f}
   .sidebar,.drawer-scrim{transition:none!important}
 }
 
+
+/* Theme-tint annual chart bars, insight cards, and every visible focus glow. */
+body[data-theme=ruby] .annual-bars .bar:nth-child(1) i{background:#f2cbd1}
+body[data-theme=ruby] .annual-bars .bar:nth-child(2) i{background:#d87888}
+body[data-theme=ruby] .annual-bars .bar:nth-child(3) i{background:#a73b4b}
+body[data-theme=ruby] .annual-bars .bar span{color:#f4d6dc}
+body[data-theme=gold] .annual-bars .bar:nth-child(1) i{background:#f1dfad}
+body[data-theme=gold] .annual-bars .bar:nth-child(2) i{background:#cfb366}
+body[data-theme=gold] .annual-bars .bar:nth-child(3) i{background:#957a3b}
+body[data-theme=gold] .annual-bars .bar span{color:#e8ddb9}
+body[data-theme=ruby] .insight-stat{background:linear-gradient(145deg,#761923,#541019);border-color:#a14349;color:#fff}
+body[data-theme=ruby] .insight-stat .stat-label,body[data-theme=ruby] .insight-stat small{color:#f1cbd4}
+body[data-theme=ruby] .insight-stat strong{color:#fff}
+body[data-theme=gold] .insight-stat{background:linear-gradient(145deg,#29251c,#17140f);border-color:#a88d4c;color:#fff}
+body[data-theme=gold] .insight-stat .stat-label,body[data-theme=gold] .insight-stat small{color:#dfd1a5}
+body[data-theme=gold] .insight-stat strong{color:#fff}
+body[data-theme=ruby] .field input:focus,body[data-theme=ruby] .field select:focus,body[data-theme=ruby] .input-wrap:focus-within,body[data-theme=ruby] .insight-toolbar input:focus{border-color:#c85b6c;box-shadow:0 0 0 3px #84192238}
+body[data-theme=gold] .field input:focus,body[data-theme=gold] .field select:focus,body[data-theme=gold] .input-wrap:focus-within,body[data-theme=gold] .insight-toolbar input:focus{border-color:#b3954e;box-shadow:0 0 0 3px #d7c47b55}
+body[data-theme=ruby] .category-entry-button:focus-visible,body[data-theme=ruby] .saved-category-chip:focus-visible,body[data-theme=ruby] .theme-trigger:focus-visible,body[data-theme=ruby] .theme-option:focus-visible{outline-color:#e28b9b;box-shadow:0 0 0 3px #84192235}
+body[data-theme=gold] .category-entry-button:focus-visible,body[data-theme=gold] .saved-category-chip:focus-visible,body[data-theme=gold] .theme-trigger:focus-visible,body[data-theme=gold] .theme-option:focus-visible{outline-color:#d9bf78;box-shadow:0 0 0 3px #d7c47b40}
+body[data-theme=ruby] .button.primary:focus-visible{box-shadow:0 0 0 3px #f2a8b855}
+body[data-theme=gold] .button.primary:focus-visible{box-shadow:0 0 0 3px #d7c47b70}
+
+
