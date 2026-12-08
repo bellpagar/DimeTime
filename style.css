@@ -38,7 +38,6 @@ body[data-theme="ruby"] .saved-category-label{color:#8b6670}body[data-theme="rub
 body[data-theme="gold"] .saved-category-label{color:#827958}body[data-theme="gold"] .saved-category-chip{border-color:#e8dfc5;color:#5f532e}body[data-theme="gold"] .saved-category-chip:hover,body[data-theme="gold"] .saved-category-chip.selected{border-color:#b59a56;background:#f4eedb;color:#75602a}
 @media(prefers-reduced-motion:reduce){.saved-category-chip{transition:none!important}}
 
-
 /* Push notification control sits over the marble page background on every theme. */
 #pushReminderToggle{color:#fff}#pushReminderToggle:hover,#pushReminderToggle:focus-visible{color:#fff;opacity:.88}
 
@@ -47,13 +46,10 @@ body .section-heading .text-button[data-go=monthly]{color:#fff}body .section-hea
 
 /* Match the expense page heading copy to its selected marble palette. */
 body[data-theme=ruby] .page-heading .eyebrow{color:#efb9c2}body[data-theme=ruby] .page-heading .lede{color:#f0cdd2}body[data-theme=gold] .page-heading .eyebrow{color:#d7c782}body[data-theme=gold] .page-heading .lede{color:#dfd1a5}
-
 /* Dashboard summary cards follow the selected theme and keep their totals readable. */
 body[data-theme=emerald] .stat-card{background:linear-gradient(145deg,#23684d,#174b39);border-color:#579276;color:#fff}body[data-theme=emerald] .stat-card .stat-label,body[data-theme=emerald] .stat-card small{color:#cce3d1}body[data-theme=emerald] .stat-card strong{color:#fff}body[data-theme=emerald] .stat-card .stat-icon{background:#ffffff1c;color:#d6efdc}
 body[data-theme=ruby] .stat-card{background:linear-gradient(145deg,#841922,#571119);border-color:#a14349;color:#fff}body[data-theme=ruby] .stat-card .stat-label,body[data-theme=ruby] .stat-card small{color:#f1cbd4}body[data-theme=ruby] .stat-card strong{color:#fff}body[data-theme=ruby] .stat-card .stat-icon{background:#ffffff20;color:#ffd8df}
 body[data-theme=gold] .stat-card{background:linear-gradient(145deg,#29251c,#17140f);border-color:#b89b55;color:#fff}body[data-theme=gold] .stat-card .stat-label,body[data-theme=gold] .stat-card small{color:#dfd1a5}body[data-theme=gold] .stat-card strong{color:#fff}body[data-theme=gold] .stat-card .stat-icon{background:#d7c47b20;color:#e7ce83}
-
-
 /* Finish Ruby and Dark palette coverage for shared navigation, badges, and panels. */
 body[data-theme=ruby] .brand small,body[data-theme=ruby] .nav-link{color:#f0cbd1}
 body[data-theme=ruby] .nav-link b{color:#dc9da7}
@@ -99,7 +95,6 @@ body[data-theme=gold] .empty-state p,body[data-theme=gold] .productivity-card p,
 body[data-theme=gold] .productivity-icon{background:#e9dfbd;color:#75602a}
 body[data-theme=gold] .insight-toolbar input{border-color:#ded0a3;color:#55451d}
 body[data-theme=gold] .insight-caption{color:#756b4f}
-
 .menu-toggle,.drawer-scrim,.drawer-account{display:none}
 @media(max-width:740px){
   body{padding-bottom:0;overflow-x:hidden}
@@ -142,8 +137,6 @@ body[data-theme=gold] .insight-caption{color:#756b4f}
 @media(prefers-reduced-motion:reduce){
   .sidebar,.drawer-scrim{transition:none!important}
 }
-
-
 /* Theme-tint annual chart bars, insight cards, and every visible focus glow. */
 body[data-theme=ruby] .annual-bars .bar:nth-child(1) i{background:#f2cbd1}
 body[data-theme=ruby] .annual-bars .bar:nth-child(2) i{background:#d87888}
@@ -165,9 +158,6 @@ body[data-theme=ruby] .category-entry-button:focus-visible,body[data-theme=ruby]
 body[data-theme=gold] .category-entry-button:focus-visible,body[data-theme=gold] .saved-category-chip:focus-visible,body[data-theme=gold] .theme-trigger:focus-visible,body[data-theme=gold] .theme-option:focus-visible{outline-color:#d9bf78;box-shadow:0 0 0 3px #d7c47b40}
 body[data-theme=ruby] .button.primary:focus-visible{box-shadow:0 0 0 3px #f2a8b855}
 body[data-theme=gold] .button.primary:focus-visible{box-shadow:0 0 0 3px #d7c47b70}
-
-
-
 /* Category pies, view toggle, and hover details for monthly spending. */
 .today-pie-wrap{position:relative;z-index:1;display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:18px;margin-top:28px}
 .pie-chart{width:132px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#ffffff35 0deg 360deg);box-shadow:0 0 0 5px #ffffff12}
@@ -222,6 +212,30 @@ body[data-theme=ruby] .daily-breakdown-head{color:#762631}
 body[data-theme=gold] .daily-breakdown-head{color:#625324}
 body[data-theme=ruby] .daily-breakdown-empty,body[data-theme=ruby] .daily-breakdown-empty strong{color:#762631}
 body[data-theme=gold] .daily-breakdown-empty,body[data-theme=gold] .daily-breakdown-empty strong{color:#625324}
+.category-row{width:100%;border:0;background:transparent;text-align:left;color:inherit;font:inherit;cursor:pointer;border-radius:5px;transition:background .18s,transform .18s;padding-top:3px;padding-left:3px;padding-right:3px}
+.category-row:hover{background:#1a745608;transform:translateX(2px)}
+.category-row:focus-visible,.category-pie-choice:focus-visible{outline:2px solid #2d875d;outline-offset:3px}
+.category-pie-choice{width:100%;border:0;background:transparent;color:inherit;font:inherit;text-align:left;padding:3px 4px;border-radius:5px;cursor:pointer;transition:background .18s,transform .18s}
+.category-pie-choice:hover{background:#1a745608;transform:translateX(2px)}
+.category-back-button{border:1px solid #dfe8df;border-radius:8px;background:#fff;padding:9px 12px;color:#426c50;font:600 11px var(--sans);cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.category-back-button:hover{background:#edf5ee;transform:translateX(-2px)}
+.category-detail-heading{margin-top:20px}
+.category-detail-summary{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:20px 0;padding:20px 22px;border:1px solid #dce8dd;border-radius:12px;background:#edf5ee;color:#294c36}
+.category-detail-summary .eyebrow{display:block;margin-bottom:6px;color:#6d8b71}
+.category-detail-summary strong{font:700 25px var(--display);letter-spacing:-.6px}
+.category-detail-summary>span{color:#6c7d6e;font-size:11px}
+body[data-theme=ruby] .category-row:hover,body[data-theme=ruby] .category-pie-choice:hover{background:#8419220c}
+body[data-theme=ruby] .category-row:focus-visible,body[data-theme=ruby] .category-pie-choice:focus-visible{outline-color:#c85b6c}
+body[data-theme=ruby] .category-back-button{border-color:#e7c5ca;background:#fff8f8;color:#841922}
+body[data-theme=ruby] .category-back-button:hover{background:#f9e9ec}
+body[data-theme=ruby] .category-detail-summary{border-color:#e7c5ca;background:#f9e9ec;color:#641822}
+body[data-theme=ruby] .category-detail-summary .eyebrow,body[data-theme=ruby] .category-detail-summary>span{color:#8f4550}
+body[data-theme=gold] .category-row:hover,body[data-theme=gold] .category-pie-choice:hover{background:#b3954e12}
+body[data-theme=gold] .category-row:focus-visible,body[data-theme=gold] .category-pie-choice:focus-visible{outline-color:#b3954e}
+body[data-theme=gold] .category-back-button{border-color:#e6dbb9;background:#fcf9ef;color:#66531f}
+body[data-theme=gold] .category-back-button:hover{background:#f4eedc}
+body[data-theme=gold] .category-detail-summary{border-color:#e6dbb9;background:#f4eedc;color:#51451f}
+body[data-theme=gold] .category-detail-summary .eyebrow,body[data-theme=gold] .category-detail-summary>span{color:#756a45}
 @media(max-width:740px){
  .today-pie-wrap{grid-template-columns:115px minmax(0,1fr);gap:14px;margin-top:23px}
  .today-pie-wrap>.pie-chart{width:115px}
@@ -235,5 +249,4 @@ body[data-theme=gold] .daily-breakdown-empty,body[data-theme=gold] .daily-breakd
  .category-pie-view{grid-template-columns:95px minmax(0,1fr);gap:10px}
  .pie-legend-item{font-size:9px}
 }
-
 
