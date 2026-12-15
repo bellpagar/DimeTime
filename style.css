@@ -259,3 +259,32 @@ body[data-theme=gold] .category-detail-summary .eyebrow,body[data-theme=gold] .c
 .expense-edit-toggle{min-width:50px;text-align:right}
 @media(max-width:740px){.expense-value{gap:8px;padding:10px}}
 
+/* Monthly bill payment state controls. */
+.monthly-bill-row{transition:background .2s,border-color .2s,box-shadow .2s}
+.monthly-bill-row.bill-paid{background:#e5f4e8;border-color:#b9dcc2;box-shadow:inset 4px 0 #39865a}
+.monthly-bill-row.bill-paid .bill-avatar{background:#d1ebd8;color:#276b43}
+.bill-payment-controls{display:flex;align-items:center;gap:5px;flex-shrink:0}
+.bill-payment-button{border:1px solid transparent;border-radius:7px;padding:7px 10px;font:600 10px var(--sans);cursor:pointer;transition:filter .16s,transform .16s,box-shadow .16s}
+.bill-payment-button:hover{filter:brightness(.96);transform:translateY(-1px)}
+.bill-payment-button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.bill-payment-button.paid-choice{background:#e3f3e7;border-color:#b8d9c0;color:#276b43}
+.bill-payment-button.unpaid-choice{background:#fde8e8;border-color:#eec1c1;color:#a33138}
+.bill-payment-button.paid-choice.selected{background:#388653;border-color:#388653;color:#fff;box-shadow:0 2px 7px #276b4330}
+.bill-payment-button.unpaid-choice.selected{background:#bb3940;border-color:#bb3940;color:#fff;box-shadow:0 2px 7px #a3313830}
+.due-pill.paid{background:#d1ebd8;color:#276b43}
+@media(max-width:740px){.monthly-bill-row{flex-wrap:wrap}.monthly-bill-row .bill-info{min-width:calc(100% - 56px)}.monthly-bill-row .bill-payment-controls{margin-left:48px}.monthly-bill-row .bill-amount{margin-left:auto}}
+
+/* Clear edit control and animated delete affordance. */
+.expense-edit-toggle{min-width:66px;text-align:center;padding:7px 12px;border:1px solid #d8e3d9;border-radius:8px;background:#f1f6ef;color:#285f43!important;font-weight:700;transition:background .18s,border-color .18s,transform .18s,box-shadow .18s}
+.expense-edit-toggle:hover{background:#e4f0e5;border-color:#b9d3bd;transform:translateY(-1px);box-shadow:0 3px 10px #1d4a2b15}
+.expense-edit-toggle[aria-pressed=true]{background:#285f43;color:#fff!important;border-color:#285f43}
+body[data-theme=ruby] .expense-edit-toggle{background:#fff0f1;border-color:#e4b8bf;color:#841922!important}
+body[data-theme=ruby] .expense-edit-toggle:hover{background:#f9e1e5;border-color:#d79da7}
+body[data-theme=ruby] .expense-edit-toggle[aria-pressed=true]{background:#841922;border-color:#841922;color:#fff!important}
+body[data-theme=gold] .expense-edit-toggle{background:#f4eedc;border-color:#d9c99b;color:#604e1c!important}
+body[data-theme=gold] .expense-edit-toggle:hover{background:#eee4c4;border-color:#c5ad68}
+body[data-theme=gold] .expense-edit-toggle[aria-pressed=true]{background:#ae9144;border-color:#ae9144;color:#fff!important}
+.expense-value .expense-delete-button{width:0;height:30px;flex:0 0 0;padding:0;overflow:hidden;opacity:0;transform:scale(.55);visibility:hidden;pointer-events:none;transition:width .22s ease,flex-basis .22s ease,padding .22s ease,opacity .18s ease,transform .22s cubic-bezier(.2,.8,.2,1),visibility 0s linear .22s}
+body.expense-edit-mode .expense-value .expense-delete-button{width:30px;flex-basis:30px;padding:5px;opacity:1;transform:scale(1);visibility:visible;pointer-events:auto;transition:width .22s ease,flex-basis .22s ease,padding .22s ease,opacity .18s ease,transform .22s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.expense-value .expense-delete-button:focus-visible{outline:2px solid #b55145;outline-offset:2px}
+
