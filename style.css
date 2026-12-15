@@ -250,3 +250,12 @@ body[data-theme=gold] .category-detail-summary .eyebrow,body[data-theme=gold] .c
  .pie-legend-item{font-size:9px}
 }
 
+/* Amount tiers for daily expense cards and edit-only delete controls. */
+.expense-value.expense-under-5{background:#fff;border-color:#e7ebe5}
+.expense-value.expense-5-10{background:#e5f4e8;border-color:#c7e4ce}
+.expense-value.expense-10-30{background:#fff0dc;border-color:#f0d2a8}
+.expense-value.expense-30-plus{background:#fbe5e6;border-color:#edc1c4}
+.expense-value .bill-info strong,.expense-value .bill-amount{color:#202925}
+.expense-edit-toggle{min-width:50px;text-align:right}
+@media(max-width:740px){.expense-value{gap:8px;padding:10px}}
+
