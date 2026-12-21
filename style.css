@@ -288,3 +288,22 @@ body[data-theme=gold] .expense-edit-toggle[aria-pressed=true]{background:#ae9144
 body.expense-edit-mode .expense-value .expense-delete-button{width:30px;flex-basis:30px;padding:5px;opacity:1;transform:scale(1);visibility:visible;pointer-events:auto;transition:width .22s ease,flex-basis .22s ease,padding .22s ease,opacity .18s ease,transform .22s cubic-bezier(.2,.8,.2,1),visibility 0s}
 .expense-value .expense-delete-button:focus-visible{outline:2px solid #b55145;outline-offset:2px}
 
+/* Daily spending graph and list switch. */
+.daily-spending-card-top{align-items:center}
+.daily-spending-list{height:145px;max-height:145px;overflow:auto;display:grid;align-content:start;gap:5px;padding:2px 2px 5px}
+.daily-spending-row{display:grid;grid-template-columns:minmax(72px,1fr) auto auto 18px;align-items:center;gap:12px;width:100%;min-height:34px;padding:6px 9px;border:1px solid #e8ece6;border-radius:7px;background:#fff;color:#526157;text-align:left;font:500 10px var(--sans);cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.daily-spending-row:hover{background:#f3f7f1;transform:translateX(2px)}
+.daily-spending-row small{color:#929a91;font-size:9px}
+.daily-spending-row strong{color:#283b2e;font:650 10px var(--display);white-space:nowrap}
+.daily-spending-row-arrow{color:#75927a;text-align:right}
+.daily-spending-row:focus-visible{outline:2px solid #4b8962;outline-offset:2px}
+.daily-spending-empty{display:grid;place-items:center;height:100%;color:#89938a;font-size:10px}
+body[data-theme=ruby] .daily-spending-row:hover{background:#fff3f4}
+body[data-theme=ruby] .daily-spending-row.selected{background:#f9e8eb;border-color:#dbaab2;color:#841922}
+body[data-theme=ruby] .daily-spending-row:focus-visible{outline-color:#c85b6c}
+body[data-theme=gold] .daily-spending-row:hover{background:#fcf8ed}
+body[data-theme=gold] .daily-spending-row.selected{background:#f3eedc;border-color:#d8c99d;color:#67531f}
+body[data-theme=gold] .daily-spending-row:focus-visible{outline-color:#b3954e}
+.daily-spending-row.selected{background:#edf5ee;border-color:#c5dcc9;color:#315b43}
+@media(max-width:740px){.daily-spending-card-top{align-items:flex-start;gap:10px}.daily-spending-row{gap:8px;grid-template-columns:minmax(65px,1fr) auto auto 14px}}
+
