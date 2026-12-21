@@ -304,3 +304,14 @@ body[data-theme=gold] .daily-line-point{fill:#ad9146}
 body[data-theme=gold] .daily-line-point.selected{fill:#6f581b}
 @media(max-width:740px){.daily-spending-card-top{align-items:flex-start;gap:10px}}
 
+/* Monthly insight spreadsheet export. */
+.insight-toolbar-actions{display:flex;align-items:center;gap:14px}
+.insight-export-button{height:36px;white-space:nowrap;background:#285f43;color:#fff}
+.insight-export-button:hover{background:#1f5037}
+.insight-export-button span{padding-left:8px}
+body[data-theme=ruby] .insight-export-button{background:#841922;color:#fff}
+body[data-theme=ruby] .insight-export-button:hover{background:#6f141c}
+body[data-theme=gold] .insight-export-button{background:#ad9146;color:#18150e}
+body[data-theme=gold] .insight-export-button:hover{background:#9b8039}
+@media(max-width:740px){.insight-toolbar-actions{width:100%;justify-content:space-between;gap:8px}.insight-export-button{height:34px;padding:0 10px;font-size:10px}}
+
