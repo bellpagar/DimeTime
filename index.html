@@ -56,7 +56,7 @@
     <section class="page" id="page-insight">
       <div id="insightOverview">
       <div class="page-heading"><div><div class="eyebrow">YOUR SPENDING, GATHERED</div><h1>A month in <em>perspective.</em></h1><p class="lede">See how your daily expenses add up, day by day and category by category.</p></div><div class="heading-stamp">◒ <span>MONTHLY<br>REFLECTION</span></div></div>
-      <div class="insight-toolbar"><div><div class="eyebrow">CHOOSE A MONTH</div><input type="month" id="insightMonth"></div><div class="insight-caption">Based on expenses you logged in Daily expenses.</div></div>
+      <div class="insight-toolbar"><div><div class="eyebrow">CHOOSE A MONTH</div><input type="month" id="insightMonth"></div><div class="insight-toolbar-actions"><div class="insight-caption">Based on expenses you logged in Daily expenses.</div><button id="exportInsightButton" class="button primary insight-export-button" type="button">Export to sheet <span>↓</span></button></div></div>
       <div class="insight-stats"><article class="insight-stat featured"><div class="stat-label">TOTAL SPENT</div><strong id="insightTotal">$0</strong><small id="insightMonthName">This month</small></article><article class="insight-stat"><div class="stat-label">DAILY AVERAGE</div><strong id="insightAverage">$0</strong><small>per calendar day</small></article><article class="insight-stat"><div class="stat-label">SPENDING DAYS</div><strong id="insightDays">0</strong><small id="insightExpenseCount">0 expenses</small></article><article class="insight-stat"><div class="stat-label">BIGGEST DAY</div><strong id="insightBiggest">$0</strong><small id="insightBiggestDate">No expenses yet</small></article></div>
       <div class="insight-grid"><article class="card chart-card"><div class="card-top daily-spending-card-top"><div><div class="eyebrow">DAILY SPENDING</div><h2>Your month, one day at a time.</h2></div><div class="chart-view-toggle" id="dailySpendingViewToggle" role="group" aria-label="Daily spending view"><button type="button" data-daily-view="bar" aria-pressed="true">Bar</button><button type="button" data-daily-view="line" aria-pressed="false">Graph</button></div></div><div id="dailySpendingGraph"><div class="expense-chart" id="expenseChart" aria-label="Daily spending graph"></div></div><div class="daily-chart-detail" id="dailyChartDetail" aria-live="polite"><div class="eyebrow">DAILY CATEGORY SPENDING</div><div id="dailyBreakdown"></div></div></article><article class="card category-card"><div class="category-card-heading"><div><div class="eyebrow">WHERE IT WENT</div><h2>By category</h2></div><div class="chart-view-toggle" id="categoryViewToggle" role="group" aria-label="Category chart view"><button type="button" data-category-view="list" aria-pressed="true">List</button><button type="button" data-category-view="pie" aria-pressed="false">Pie</button></div></div><div id="categoryBreakdown" class="category-breakdown"></div></article></div>
       </div>
@@ -84,7 +84,7 @@
   <div id="toast" class="toast" role="status"></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="config.js"></script>
-  <script src="app.js?v=20261221-exclusive-daily-views"></script>
+  <script src="app.js?v=20261221-insight-export"></script>
 </body></html>
 
 
